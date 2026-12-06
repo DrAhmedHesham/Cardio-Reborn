@@ -30,7 +30,7 @@ struct CardDetailView: View {
 
     var body: some View {
         ZStack {
-            Rectangle().fill(.ultraThinMaterial).ignoresSafeArea()
+            AppBackground()
                 .onTapGesture { onClose() }
 
             VStack(spacing: 0) {
@@ -141,21 +141,15 @@ struct CardDetailView: View {
     }
 
     private var rail: some View {
-        VStack(alignment: .leading, spacing: 10) {
-            Text("More cards")
-                .font(.system(size: 12, weight: .semibold))
-                .foregroundColor(.secondary)
-                .padding(.horizontal, 24)
-            ScrollView(.horizontal, showsIndicators: false) {
-                HStack(spacing: 12) {
-                    ForEach(others) { c in
-                        CardFace(card: c)
-                            .frame(width: 118)
-                            .onTapGesture { onPick(c) }
-                    }
+        ScrollView(.horizontal, showsIndicators: false) {
+            HStack(spacing: 12) {
+                ForEach(others) { c in
+                    CardFace(card: c)
+                        .frame(width: 118)
+                        .onTapGesture { onPick(c) }
                 }
-                .padding(.horizontal, 24)
             }
+            .padding(.horizontal, 24)
         }
     }
 }
