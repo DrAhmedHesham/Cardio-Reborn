@@ -1,0 +1,144 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Cardio Reborn — Wallet/Pay icon refinements</title>
+<style>
+  :root{--bg:#08080b;--ink:#f5f5f7;--dim:#9a9aa6;--faint:#6b6b76;--accent:#19b58b;
+    --sf:-apple-system,BlinkMacSystemFont,"SF Pro Display","Segoe UI",Inter,system-ui,sans-serif;}
+  *{box-sizing:border-box;margin:0;padding:0}
+  body{background:radial-gradient(1100px 650px at 85% -10%,rgba(25,181,139,.14),transparent 60%),
+      radial-gradient(1000px 600px at -10% 110%,rgba(108,92,231,.14),transparent 55%),var(--bg);
+    color:var(--ink);font-family:var(--sf);-webkit-font-smoothing:antialiased;padding:48px 28px 80px}
+  .wrap{max-width:1120px;margin:0 auto}
+  .masthead{text-align:center;margin-bottom:34px}
+  .kicker{font-size:12px;letter-spacing:.32em;text-transform:uppercase;color:var(--accent);font-weight:600}
+  h1{font-size:34px;font-weight:700;letter-spacing:-.02em;margin:10px 0 10px;
+     background:linear-gradient(180deg,#fff,#b9b9c6);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent}
+  .sub{color:var(--dim);font-size:14.5px;max-width:620px;margin:0 auto;line-height:1.6}
+  .sub b{color:#e7e7ee;font-weight:600}
+  .fam{font-size:12px;letter-spacing:.24em;text-transform:uppercase;color:var(--faint);font-weight:600;
+    display:flex;align-items:center;gap:14px;margin:46px 0 24px}
+  .fam:before,.fam:after{content:"";height:1px;flex:1;background:rgba(255,255,255,.08)}
+  .grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(190px,1fr));gap:36px 26px}
+  .cell{text-align:center}
+  .tile{width:128px;height:128px;border-radius:29px;margin:0 auto;position:relative;overflow:hidden;
+    box-shadow:0 22px 46px -18px rgba(0,0,0,.8),inset 0 0 0 1px rgba(255,255,255,.06)}
+  .tile svg{position:absolute;inset:0;width:100%;height:100%}
+  .nm{font-size:13.5px;font-weight:600;margin-top:15px}
+  .nm span{color:var(--faint);font-weight:500}
+  .rz{font-size:11.5px;color:var(--dim);margin-top:5px;line-height:1.5;max-width:195px;margin:5px auto 0}
+  .foot{text-align:center;color:var(--faint);font-size:12.5px;margin-top:60px;line-height:1.8}
+  .foot b{color:#cfcfe0}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="masthead">
+    <div class="kicker">Cardio Reborn</div>
+    <h1>4 &amp; 5, now reading as Wallet / Pay</h1>
+    <p class="sub">Your two favourites — the <b>diagonal split</b> (#4) and the <b>offset stack</b> (#5) — each given an unmistakable Apple Wallet / Apple&nbsp;Pay signal: the contactless waves and the multi-colour fanned cards from the Wallet app itself.</p>
+  </div>
+
+  <div class="fam">From #4 · Diagonal split</div>
+  <div class="grid">
+    <div class="cell">
+      <div class="tile">
+        <svg viewBox="0 0 128 128">
+          <rect width="128" height="128" fill="#15151a"/>
+          <defs><clipPath id="s1"><rect x="20" y="34" width="72" height="56" rx="12"/></clipPath></defs>
+          <g clip-path="url(#s1)"><rect x="20" y="34" width="72" height="56" fill="#6c5ce7"/><path d="M20 90 L92 34 V90 Z" fill="#ff5a4d"/></g>
+          <rect x="30" y="72" width="18" height="7" rx="3.5" fill="#f3ead6"/>
+          <path d="M100 48a22 22 0 010 32" fill="none" stroke="#f3ead6" stroke-width="5" stroke-linecap="round"/>
+          <path d="M108 40a34 34 0 010 48" fill="none" stroke="#f3ead6" stroke-width="5" stroke-linecap="round" opacity=".55"/>
+        </svg>
+      </div>
+      <div class="nm">4a <span>· Split + Tap</span></div>
+      <div class="rz">The duotone card with contactless waves — the universal Apple&nbsp;Pay signal.</div>
+    </div>
+    <div class="cell">
+      <div class="tile">
+        <svg viewBox="0 0 128 128">
+          <rect width="128" height="128" fill="#f3ead6"/>
+          <defs><clipPath id="s2"><rect x="22" y="36" width="66" height="52" rx="11"/></clipPath></defs>
+          <g clip-path="url(#s2)"><rect x="22" y="36" width="66" height="52" fill="#19b58b"/><path d="M22 88 L88 36 V88 Z" fill="#15151a"/></g>
+          <rect x="31" y="50" width="15" height="10" rx="3" fill="#e6b24d"/>
+          <path d="M96 52a20 20 0 010 20M96 52" fill="none" stroke="#15151a" stroke-width="5" stroke-linecap="round"/>
+          <path d="M104 45a32 32 0 010 34" fill="none" stroke="#15151a" stroke-width="5" stroke-linecap="round" opacity=".5"/>
+        </svg>
+      </div>
+      <div class="nm">4b <span>· Split + Chip + Tap</span></div>
+      <div class="rz">Adds the EMV chip so it reads as a real payment card, light bg for contrast.</div>
+    </div>
+    <div class="cell">
+      <div class="tile">
+        <svg viewBox="0 0 128 128">
+          <rect width="128" height="128" fill="#15151a"/>
+          <defs><clipPath id="s3"><rect x="28" y="30" width="72" height="56" rx="12"/></clipPath></defs>
+          <g clip-path="url(#s3)">
+            <rect x="28" y="30" width="72" height="56" fill="#ff5a4d"/>
+            <path d="M28 86 L100 30 V86 Z" fill="#6c5ce7"/>
+          </g>
+          <rect x="37" y="44" width="15" height="10" rx="3" fill="#f3ead6"/>
+          <path d="M40 98h48" stroke="#19b58b" stroke-width="7" stroke-linecap="round"/>
+          <path d="M40 98h20l5-10 7 20 4-10h12" fill="none" stroke="#f3ead6" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="nm">4c <span>· Split + Pulse bar</span></div>
+      <div class="rz">Keeps the “cardio” heartbeat as a pay-bar beneath the split card.</div>
+    </div>
+  </div>
+
+  <div class="fam">From #5 · Offset stack (reads as Apple Wallet)</div>
+  <div class="grid">
+    <div class="cell">
+      <div class="tile">
+        <svg viewBox="0 0 128 128">
+          <rect width="128" height="128" fill="#15151a"/>
+          <rect x="30" y="30" width="68" height="34" rx="8" fill="#ff5a4d"/>
+          <rect x="30" y="48" width="68" height="34" rx="8" fill="#e6b24d"/>
+          <rect x="30" y="66" width="68" height="34" rx="8" fill="#19b58b"/>
+          <rect x="38" y="76" width="15" height="10" rx="3" fill="#15151a" opacity=".55"/>
+        </svg>
+      </div>
+      <div class="nm">5a <span>· Wallet fan</span></div>
+      <div class="rz">Three fanned cards in distinct colours — the exact language of the Wallet app icon.</div>
+    </div>
+    <div class="cell">
+      <div class="tile">
+        <svg viewBox="0 0 128 128">
+          <rect width="128" height="128" fill="#f3ead6"/>
+          <rect x="26" y="28" width="64" height="32" rx="8" fill="#6c5ce7"/>
+          <rect x="26" y="45" width="64" height="32" rx="8" fill="#ff5a4d"/>
+          <rect x="26" y="62" width="64" height="32" rx="8" fill="#15151a"/>
+          <path d="M100 60a18 18 0 010 20" fill="none" stroke="#15151a" stroke-width="4.5" stroke-linecap="round"/>
+          <path d="M107 53a29 29 0 010 34" fill="none" stroke="#15151a" stroke-width="4.5" stroke-linecap="round" opacity=".5"/>
+        </svg>
+      </div>
+      <div class="nm">5b <span>· Wallet fan + Tap</span></div>
+      <div class="rz">The fan plus contactless waves: Wallet and Pay in one mark. Light variant.</div>
+    </div>
+    <div class="cell">
+      <div class="tile">
+        <svg viewBox="0 0 128 128">
+          <rect width="128" height="128" fill="#101a17"/>
+          <rect x="34" y="52" width="66" height="40" rx="9" fill="#15151a" opacity=".3"/>
+          <rect x="30" y="44" width="66" height="40" rx="9" fill="#15151a" opacity=".6"/>
+          <rect x="26" y="34" width="66" height="40" rx="9" fill="#19b58b"/>
+          <rect x="34" y="60" width="15" height="10" rx="3" fill="#e6b24d"/>
+          <path d="M34 50h20l4-9 7 18 4-9h8" fill="none" stroke="#0c1513" stroke-width="3.5" stroke-linecap="round" stroke-linejoin="round"/>
+        </svg>
+      </div>
+      <div class="nm">5c <span>· Stack + Beat</span></div>
+      <div class="rz">Tonal stack (matches the Wallet Stack home) with a heartbeat on the top card.</div>
+    </div>
+  </div>
+
+  <div class="foot">
+    Reply with a code — e.g. <b>“5a”</b> or <b>“4a but teal”</b>. Any can swap palette or go flatter.<br>
+    I’ll cut the full AppIcon set (1024 → 29pt) from the one you pick.
+  </div>
+</div>
+</body>
+</html>
